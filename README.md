@@ -105,7 +105,4 @@ For physical USB serial hardware, install `pyserial` separately (`pip install py
 | [`.agent-context/SECURITY.md`](.agent-context/SECURITY.md) | Local-only defaults, CORS, validation, agent safety |
 | [`docs/api/telemetry-api.md`](docs/api/telemetry-api.md) | REST & `/ws/telemetry` contract |
 
-## 1-Minute Faculty Pitch Notes
 
-- **Assoc. Prof. Kohichi Ogawa (Rack Monitoring Rails):** *"I built `TwinSight-3D` around browser-based 3D simulation of an 8-unit server rack and motorized inspection rail using React Three Fiber v9, FastAPI WebSockets, and OpenCV HSV/FFT — achieving 0.9807 Macro-F1 and explicit `STALE` timeout handling (`2010 ms`) rather than silently masking drops."*
-- **Dr. Sushil Raut / Prof. Idaku Ishii / Assoc. Prof. Kohei Shimasaki (HFR / Digital Monozukuri):** *"This prototype runs the 30 fps OpenCV + reference-stabilized Hann-FFT stage (0.0027 Hz MAE up to the 15 Hz Nyquist limit, avoiding frame-diff `2f` aliasing). Swapping only the frame producer to an HFR/event camera scales the same tracking and 3D digital-twin loop to kHz industrial vibration monitoring."*
