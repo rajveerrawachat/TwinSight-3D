@@ -1,0 +1,251 @@
+{
+  "clips_evaluated": 50,
+  "frames_processed": 7500,
+  "cpu_throughput_fps": 119.06,
+  "nyquist_hz": 15.0,
+  "classification": {
+    "baseline_rgb": {
+      "accuracy": 0.5,
+      "macro_f1": 0.3947,
+      "normal_false_alarm_rate": 0.0,
+      "per_class": {
+        "NORMAL": {
+          "precision": 0.4444,
+          "recall": 1.0,
+          "f1": 0.6154,
+          "support": 20
+        },
+        "WARNING": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333,
+          "support": 15
+        },
+        "FAULT": {
+          "precision": 1.0,
+          "recall": 0.1333,
+          "f1": 0.2353,
+          "support": 15
+        }
+      },
+      "confusion_matrix": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          12,
+          3,
+          0
+        ],
+        [
+          13,
+          0,
+          2
+        ]
+      ]
+    },
+    "proposed_hsv_blink_fft": {
+      "accuracy": 0.98,
+      "macro_f1": 0.9807,
+      "normal_false_alarm_rate": 0.05,
+      "per_class": {
+        "NORMAL": {
+          "precision": 1.0,
+          "recall": 0.95,
+          "f1": 0.9744,
+          "support": 20
+        },
+        "WARNING": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1": 0.9677,
+          "support": 15
+        },
+        "FAULT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 15
+        }
+      },
+      "confusion_matrix": [
+        [
+          19,
+          1,
+          0
+        ],
+        [
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          15
+        ]
+      ]
+    }
+  },
+  "fft_mae_hz": {
+    "active_vibration_clips": 12,
+    "baseline_unwindowed_framediff": 3.5987,
+    "baseline_unwindowed_centroid": 0.0519,
+    "proposed_hann_centroid_subbin": 0.0027,
+    "per_clip": [
+      {
+        "clip": "backend\\data\\clips\\clip_029_warning.mp4",
+        "unit_id": "U04",
+        "fault_mode": "elevated_vib",
+        "f_true": 3.298,
+        "f_hann": 3.299,
+        "f_unwin_centroid": 3.281,
+        "f_unwin_framediff": 6.562,
+        "err_hann": 0.001,
+        "err_unwin_centroid": 0.017,
+        "err_unwin_framediff": 3.264
+      },
+      {
+        "clip": "backend\\data\\clips\\clip_030_warning.mp4",
+        "unit_id": "U06",
+        "fault_mode": "elevated_vib",
+        "f_true": 4.06,
+        "f_hann": 4.056,
+        "f_unwin_centroid": 3.984,
+        "f_unwin_framediff": 8.203,
+        "err_hann": 0.004,
+        "err_unwin_centroid": 0.076,
+        "err_unwin_framediff": 4.143
+      },
+      {
+        "clip": "backend\\data\\clips\\clip_031_warning.mp4",
+        "unit_id": "U03",
+        "fault_mode": "elevated_vib",
+        "f_true": 4.636,
+        "f_hann": 4.633,
+        "f_unwin_centroid": 4.688,
+        "f_unwin_framediff": 9.375,
+        "err_hann": 0.003,
+        "err_unwin_centroid": 0.052,
+        "err_unwin_framediff": 4.739
+      },
+      {
+        "clip": "backend\\data\\clips\\clip_032_warning.mp4",
+        "unit_id": "U06",
+        "fault_mode": "elevated_vib",
+        "f_true": 4.427,
+        "f_hann": 4.427,
+        "f_unwin_centroid": 4.453,
+        "f_unwin_framediff": 8.906,
+        "err_hann": 0.0,
+        "err_unwin_centroid": 0.026,
+        "err_unwin_framediff": 4.479
+      },
+      {
+        "clip": "backend\\data\\clips\\clip_033_warning.mp4",
+        "unit_id": "U07",
+        "fault_mode": "elevated_vib",
+        "f_true": 4.015,
+        "f_hann": 4.016,
+        "f_unwin_centroid": 3.984,
+        "f_unwin_framediff": 7.969,
+        "err_hann": 0.001,
+        "err_unwin_centroid": 0.031,
+        "err_unwin_framediff": 3.954
+      },
+      {
+        "clip": "backend\\data\\clips\\clip_034_warning.mp4",
+        "unit_id": "U05",
+        "fault_mode": "elevated_vib",
+        "f_true": 3.656,
+        "f_hann": 3.655,
+        "f_unwin_centroid": 3.75,
+        "f_unwin_framediff": 7.266,
+        "err_hann": 0.001,
+        "err_unwin_centroid": 0.094,
+        "err_unwin_framediff": 3.61
+      },
+      {
+        "clip": "backend\\data\\clips\\clip_035_warning.mp4",
+        "unit_id": "U01",
+        "fault_mode": "elevated_vib",
+        "f_true": 3.073,
+        "f_hann": 3.075,
+        "f_unwin_centroid": 3.047,
+        "f_unwin_framediff": 6.094,
+        "err_hann": 0.002,
+        "err_unwin_centroid": 0.026,
+        "err_unwin_framediff": 3.021
+      },
+      {
+        "clip": "backend\\data\\clips\\clip_046_fault.mp4",
+        "unit_id": "U01",
+        "fault_mode": "severe_vib",
+        "f_true": 10.47,
+        "f_hann": 10.467,
+        "f_unwin_centroid": 10.547,
+        "f_unwin_framediff": 9.141,
+        "err_hann": 0.003,
+        "err_unwin_centroid": 0.077,
+        "err_unwin_framediff": 1.329
+      },
+      {
+        "clip": "backend\\data\\clips\\clip_047_fault.mp4",
+        "unit_id": "U07",
+        "fault_mode": "severe_vib",
+        "f_true": 9.554,
+        "f_hann": 9.55,
+        "f_unwin_centroid": 9.609,
+        "f_unwin_framediff": 8.203,
+        "err_hann": 0.004,
+        "err_unwin_centroid": 0.055,
+        "err_unwin_framediff": 1.351
+      },
+      {
+        "clip": "backend\\data\\clips\\clip_048_fault.mp4",
+        "unit_id": "U06",
+        "fault_mode": "severe_vib",
+        "f_true": 10.014,
+        "f_hann": 10.009,
+        "f_unwin_centroid": 10.078,
+        "f_unwin_framediff": 10.078,
+        "err_hann": 0.005,
+        "err_unwin_centroid": 0.064,
+        "err_unwin_framediff": 0.064
+      },
+      {
+        "clip": "backend\\data\\clips\\clip_049_fault.mp4",
+        "unit_id": "U04",
+        "fault_mode": "severe_vib",
+        "f_true": 6.274,
+        "f_hann": 6.271,
+        "f_unwin_centroid": 6.328,
+        "f_unwin_framediff": 12.656,
+        "err_hann": 0.003,
+        "err_unwin_centroid": 0.054,
+        "err_unwin_framediff": 6.382
+      },
+      {
+        "clip": "backend\\data\\clips\\clip_050_fault.mp4",
+        "unit_id": "U04",
+        "fault_mode": "severe_vib",
+        "f_true": 6.746,
+        "f_hann": 6.741,
+        "f_unwin_centroid": 6.797,
+        "f_unwin_framediff": 13.594,
+        "err_hann": 0.005,
+        "err_unwin_centroid": 0.051,
+        "err_unwin_framediff": 6.848
+      }
+    ]
+  },
+  "stale_recovery": {
+    "timeout_ms": 2000,
+    "stale_at_1950ms": false,
+    "stale_at_2050ms": true,
+    "transition_ms": 2010,
+    "within_tolerance_100ms": true
+  }
+}
