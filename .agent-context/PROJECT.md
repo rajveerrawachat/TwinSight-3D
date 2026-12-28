@@ -7,7 +7,7 @@
 - Description: Browser-based 3D Digital Twin for server-rack monitoring rail systems using OpenCV vision analysis (HSV LED blink-state classification + Hann-windowed vibration FFT), FastAPI WebSocket telemetry fusion, and React 19 + React Three Fiber v9 + Recharts visualization.
 - Category: Research Prototype / Interactive 3D Digital Twin & Embedded Vision Pipeline
 - Development Stage: Local Prototype Verified (v0.1.0)
-- Repository: TBD
+- Repository: https://github.com/rajveerrawachat/TwinSight-3D
 
 ## Vision
 

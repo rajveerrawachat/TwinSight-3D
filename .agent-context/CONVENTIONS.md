@@ -55,7 +55,7 @@
 
 ## Git Practices
 
-- Repository Status: Not yet initialized (branch/remote conventions `TBD`).
+- Repository Status: Initialized (`main` tracking `https://github.com/rajveerrawachat/TwinSight-3D`; branch/PR policies `TBD`).
 - Suggested Branch Naming (when Git is initialized): `feat/<topic>`, `fix/<topic>`, `docs/<topic>`.
 - Suggested Commit Format: Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
 - Pull Request & Review Rules: `TBD` (solo research prototype currently).
