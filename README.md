@@ -77,7 +77,7 @@ cd e:\hiroshima-projects\twinsight
 ```
 Terminal 2 (Frontend, `127.0.0.1:5173`):
 ```powershell
-cd e:\hiroshima-projects\twinsight\frontend
+cd e:\twinsight\frontend
 npm run dev
 ```
 Open `http://127.0.0.1:5173/` and test **Inject Fault (U06)**, **Simulate Drop (U02)**, **Burst Drop (5 pkts)**, and **Clear All**.
