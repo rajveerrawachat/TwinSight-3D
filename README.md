@@ -64,7 +64,7 @@ python -m venv .venv
 
 ### 2. Frontend Install & Build
 ```powershell
-cd e:\hiroshima-projects\twinsight\frontend
+cd e:\twinsight\frontend
 npm install
 npm run build
 ```
